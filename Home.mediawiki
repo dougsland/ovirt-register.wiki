@@ -12,7 +12,8 @@ Welcome to the ovirt-node-register wiki!
 <b><u>Syntax of tool</u></b>:<br>
 
  # ovirt-node-register --engine-fqdn myengine.localdomain<br>
-Please note: the tool uses the configured FQDN of node to register against Engine, use --help for more options.
+Please note: the tool uses the configured FQDN of node to register against Engine, use --node-fqdn
+to use different fqdn or ip address.
 
 <b><u>Required options</u></b>:
 
@@ -44,4 +45,5 @@ Please note: the tool uses the configured FQDN of node to register against Engin
   Engine CA fingerprint
   
   --vds-port VDS_PORT
-  The port to be used in the communication between the node agent and Engine, if not provided will be used the default port 54321
+  The port to be used in the communication between the node agent and Engine,
+  if not provided will be used the default port 54321
