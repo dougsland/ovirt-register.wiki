@@ -4,10 +4,10 @@ Welcome to the ovirt-node-register wiki!
 
 <b><u>Building and Installing the rpm</u></b>:
 
-  $ git clone this-repo<br>
-  $ rpm -ivh python-ovirt-node-register-1.0-0.fc21.src.rpm<br>
-  $ rpmbuild -ba ~/rpmbuild/SPECS/python-ovirt-node-register.spec<br>
-  $ sudo yum install ~/rpmbuild/RPMS/noarch/python-ovirt-node-register-version.noarch.rpm<br>
+  $ git clone this-repo
+  $ rpm -ivh python-ovirt-node-register-NVR.src.rpm
+  $ rpmbuild -ba ~/rpmbuild/SPECS/python-ovirt-node-register.spec
+  $ sudo yum install ~/rpmbuild/RPMS/noarch/python-ovirt-node-register-NVR.noarch.rpm
 
 <b><u>Syntax of tool</u></b>:<br>
 
