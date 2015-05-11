@@ -12,7 +12,7 @@ Welcome to the ovirt-node-register wiki!
 <b><u>Syntax of tool</u></b>:<br>
 
  # ovirt-node-register --engine-fqdn myengine.localdomain<br>
-<b>Please note</b>: the tool uses the configured FQDN of node to register against Engine, use --help for more options.
+Please note: the tool uses the configured FQDN of node to register against Engine, use --help for more options.
 
 <b><u>Required options</u></b>:
 
@@ -28,16 +28,20 @@ Welcome to the ovirt-node-register wiki!
   Define a node name
   
   --ssh-user SSH_USER
-  SSH username to establish the connection with Engine. If not provided, the user which is executing the script will catch and used
+  SSH username to establish the connection with Engine.
+  If not provided, the user which is executing the script will be catch/used
   
   --ssh-port SSH_PORT
-  SSH port to establish the connection with Engine If not provided, the script will use the default SSH port 22
+  SSH port to establish the connection with Engine If not provided,
+  the script will use the default SSH port 22
   
   --check-fqdn CHECK_FQDN
-  Disable or Enable FQDN check for Engine CA, this option is enabled by default (Use: True or False)
+  Disable or Enable FQDN check for Engine CA, this option is
+  enabled by default (Use: True or False)
   
   --fingerprint FINGERPRINT
-  Specify an existing fingerprint to be validated against Engine CA fingerprint
+  Specify an existing fingerprint to be validated against
+  Engine CA fingerprint
   
   --vds-port VDS_PORT
   The port to be used in the communication between the node agent and Engine, if not provided will be used the default port 54321
