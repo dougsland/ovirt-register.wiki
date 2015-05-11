@@ -1,0 +1,43 @@
+Welcome to the ovirt-node-register wiki!
+
+<b>ovirt-node-register</b> repo provides the python-ovirt-node-register rpm package that includes the tool ovirt-node-register and a python library (ovirtnoderegister) to register supported Linux distro like: Fedora, ovirt-node, RHEL, CentOS as hypervisor of oVirt Engine. 
+
+<b><u>Building and Installing the rpm</u></b>:
+
+$ git clone this-repo<br>
+$ rpm -ivh python-ovirt-node-register-1.0-0.fc21.src.rpm<br>
+$ rpmbuild -ba ~/rpmbuild/SPECS/python-ovirt-node-register.spec<br>
+$ sudo yum install ~/rpmbuild/RPMS/noarch/python-ovirt-node-register-1.0-0.el6.noarch.rpm<br>
+
+<b><u>Syntax of tool</u></b>:<br>
+
+ # ovirt-node-register --engine-fqdn myengine.localdomain<br>
+ Please note: the tool uses the configured FQDN of node to register against Engine, use --help for more options.
+
+<b><u>Required options</u></b>:
+
+ --<b>engine-fqdn</b> ENGINE_FQDN<br>
+   Engine FQDN (See also: --check-fqdn)
+
+<b><u>Optional options</u></b>:
+
+ --<b>node-fqdn</b> NODE_FQDN<br>
+ Node FQDN or IP address
+
+ --<b>node-name</b> NODE_NAME<br>
+ Define a node name
+ 
+ --<b>ssh-user</b> SSH_USER<br>
+ SSH username to establish the connection with Engine. If not provided, the user which is executing the script will catch and used
+
+ --<b>ssh-port</b> SSH_PORT<br>
+ SSH port to establish the connection with Engine If not provided, the script will use the default SSH port 22
+ 
+ --<b>check-fqdn</b> CHECK_FQDN<br>
+ Disable or Enable FQDN check for Engine CA, this option is enabled by default (Use: True or False)
+ 
+ --<b>fingerprint</b> FINGERPRINT<br>
+ Specify an existing fingerprint to be validated against Engine CA fingerprint
+ 
+ --<b>vds-port</b> VDS_PORT<br>
+ The port to be used in the communication between the node agent and Engine, if not provided will be used the default port 54321
