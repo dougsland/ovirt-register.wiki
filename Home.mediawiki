@@ -4,10 +4,10 @@ Welcome to the ovirt-node-register wiki!
 
 <b><u>Building and Installing the rpm</u></b>:
 
-$ git clone this-repo<br>
-$ rpm -ivh python-ovirt-node-register-1.0-0.fc21.src.rpm<br>
-$ rpmbuild -ba ~/rpmbuild/SPECS/python-ovirt-node-register.spec<br>
-$ sudo yum install ~/rpmbuild/RPMS/noarch/python-ovirt-node-register-version.noarch.rpm<br>
+  $ git clone this-repo<br>
+  $ rpm -ivh python-ovirt-node-register-1.0-0.fc21.src.rpm<br>
+  $ rpmbuild -ba ~/rpmbuild/SPECS/python-ovirt-node-register.spec<br>
+  $ sudo yum install ~/rpmbuild/RPMS/noarch/python-ovirt-node-register-version.noarch.rpm<br>
 
 <b><u>Syntax of tool</u></b>:<br>
 
@@ -16,16 +16,16 @@ $ sudo yum install ~/rpmbuild/RPMS/noarch/python-ovirt-node-register-version.noa
 
 <b><u>Required options</u></b>:
 
-  --engine-fqdn ENGINE_FQDN<br>
+  --engine-fqdn ENGINE_FQDN
   Engine FQDN (See also: --check-fqdn)
 
 <b><u>Optional options</u></b>:
 
- --<b>node-fqdn</b> NODE_FQDN<br>
- Node FQDN or IP address
+  --node-fqdn NODE_FQDN
+  Node FQDN or IP address
 
- --<b>node-name</b> NODE_NAME<br>
- Define a node name
+  --node-name NODE_NAME
+  Define a node name
  
  --<b>ssh-user</b> SSH_USER<br>
  SSH username to establish the connection with Engine. If not provided, the user which is executing the script will catch and used
