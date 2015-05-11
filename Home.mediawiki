@@ -12,8 +12,8 @@ Welcome to the ovirt-node-register wiki!
 <b><u>Syntax of tool</u></b>:<br>
 
  # ovirt-node-register --engine-fqdn myengine.localdomain
-Please note: the tool uses the configured FQDN of node to register against Engine, use --node-fqdn
-to use different fqdn or ip address.
+Please note: the tool uses the configured FQDN of node to register against engine, use --node-fqdn
+to use different fqdn or ip address. Use --help for more options.
 
 <b><u>Required options</u></b>:
 
