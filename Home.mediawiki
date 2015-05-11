@@ -21,10 +21,10 @@ Engine FQDN (See also: --check-fqdn)
 
 <b><u>Optional options</u></b>:
 
- --node-fqdn NODE_FQDN<br>
+ --<b>node-fqdn</b> NODE_FQDN<br>
  Node FQDN or IP address
 
- --node-name NODE_NAME<br>
+ --<b>node-name</b> NODE_NAME<br>
  Define a node name
  
  --<b>ssh-user</b> SSH_USER<br>
