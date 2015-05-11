@@ -9,22 +9,22 @@ $ rpm -ivh python-ovirt-node-register-1.0-0.fc21.src.rpm<br>
 $ rpmbuild -ba ~/rpmbuild/SPECS/python-ovirt-node-register.spec<br>
 $ sudo yum install ~/rpmbuild/RPMS/noarch/python-ovirt-node-register-1.0-0.el6.noarch.rpm<br>
 
-<b><u>Syntax of tool</u></b>:<br>
+<b><u>Syntax of tool</u></b>:<br
 
  # ovirt-node-register --engine-fqdn myengine.localdomain<br>
  Please note: the tool uses the configured FQDN of node to register against Engine, use --help for more options.
 
 <b><u>Required options</u></b>:
 
- --<b>engine-fqdn</b> ENGINE_FQDN<br>
+ --engine-fqdn ENGINE_FQDN<br>
    Engine FQDN (See also: --check-fqdn)
 
 <b><u>Optional options</u></b>:
 
- --<b>node-fqdn</b> NODE_FQDN<br>
+ --node-fqdn NODE_FQDN<br>
  Node FQDN or IP address
 
- --<b>node-name</b> NODE_NAME<br>
+ --node-name NODE_NAME<br>
  Define a node name
  
  --<b>ssh-user</b> SSH_USER<br>
