@@ -7,7 +7,7 @@ Welcome to the ovirt-node-register wiki!
 $ git clone this-repo<br>
 $ rpm -ivh python-ovirt-node-register-1.0-0.fc21.src.rpm<br>
 $ rpmbuild -ba ~/rpmbuild/SPECS/python-ovirt-node-register.spec<br>
-$ sudo yum install ~/rpmbuild/RPMS/noarch/python-ovirt-node-register-1.0-0.el6.noarch.rpm<br>
+$ sudo yum install ~/rpmbuild/RPMS/noarch/python-ovirt-node-register-version.noarch.rpm<br>
 
 <b><u>Syntax of tool</u></b>:<br
 
