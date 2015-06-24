@@ -1,17 +1,17 @@
-Welcome to the ovirt-node-register wiki!
+Welcome to the ovirt-register wiki!
 
-<b>ovirt-node-register</b> repo provides the python-ovirt-node-register rpm package that includes the tool ovirt-node-register and a python library (ovirtnoderegister) to register supported Linux distro like: Fedora, ovirt-node, RHEL, CentOS as hypervisor of oVirt Engine. 
+<b>ovirt-register</b> repo provides the python-ovirt-register rpm package that includes the tool ovirt-register and a python library (ovirtregister) to register supported Linux distro like: Fedora, ovirt-node, RHEL, CentOS as hypervisor of oVirt Engine. 
 
 <b><u>Building and Installing the rpm</u></b>:
 
   $ git clone this-repo
-  $ rpm -ivh python-ovirt-node-register-NVR.src.rpm
-  $ rpmbuild -ba ~/rpmbuild/SPECS/python-ovirt-node-register.spec
-  $ sudo yum install ~/rpmbuild/RPMS/noarch/python-ovirt-node-register-NVR.noarch.rpm
+  $ rpm -ivh python-ovirt-register-NVR.src.rpm
+  $ rpmbuild -ba ~/rpmbuild/SPECS/python-ovirt-register.spec
+  $ sudo yum install ~/rpmbuild/RPMS/noarch/python-ovirt-register-NVR.noarch.rpm
 
 <b><u>Syntax of tool</u></b>:<br>
 
- # ovirt-node-register --engine-fqdn myengine.localdomain
+ # ovirt-register --engine-fqdn myengine.localdomain
 Please note: the tool uses the configured FQDN of node to register against engine, use --node-fqdn
 to use different fqdn or ip address. Use --help for more options.
 
