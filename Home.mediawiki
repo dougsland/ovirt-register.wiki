@@ -6,7 +6,7 @@ Welcome to the ovirt-register wiki!
 
   $ git clone this-repo
   $ cp python-ovirt-register-NVR.tar.gz ~/rpmbuild/SOURCES
-  $ rpmbuild -ba ~/rpmbuild/SPECS/python-ovirt-register.spec
+  $ rpmbuild -ba python-ovirt-register.spec
   $ sudo yum/dnf install ~/rpmbuild/RPMS/noarch/python-ovirt-register-NVR.noarch.rpm
 
 <b><u>Syntax of tool</u></b>:<br>
