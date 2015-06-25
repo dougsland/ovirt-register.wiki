@@ -5,9 +5,9 @@ Welcome to the ovirt-register wiki!
 <b><u>Building and Installing the rpm</u></b>:
 
   $ git clone this-repo
-  $ rpm -ivh python-ovirt-register-NVR.src.rpm
+  $ cp python-ovirt-register-NVR.tar.gz ~/rpmbuild/SOURCES
   $ rpmbuild -ba ~/rpmbuild/SPECS/python-ovirt-register.spec
-  $ sudo yum install ~/rpmbuild/RPMS/noarch/python-ovirt-register-NVR.noarch.rpm
+  $ sudo yum/dnf install ~/rpmbuild/RPMS/noarch/python-ovirt-register-NVR.noarch.rpm
 
 <b><u>Syntax of tool</u></b>:<br>
 
@@ -44,6 +44,6 @@ to use different fqdn or ip address. Use --help for more options.
   Specify an existing fingerprint to be validated against
   Engine CA fingerprint
   
-  --vds-port VDS_PORT
+  --vdsm-port VDSM_PORT
   The port to be used in the communication between the node agent and Engine,
   if not provided will be used the default port 54321
