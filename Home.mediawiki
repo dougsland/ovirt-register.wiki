@@ -35,7 +35,7 @@ to use different fqdn or ip address. Use --help for more options.
 <b><u>Optional options</u></b>:
   --engine-https-port ENGINE_HTTPS_PORT
   Define engine https port. If not provided, will be used 443
-
+  
   --node-fqdn NODE_FQDN
   Node FQDN or IP address
   
@@ -94,6 +94,6 @@ to use different fqdn or ip address. Use --help for more options.
            More info: see man page sudoers and the requiretty option
 
 * Fedora 22 host:
-   Message: ssh_dispatch_run_fatal: no matching key exchange method found
+   Message: ssh_dispatch_run_fatal no matching key exchange method found
    See: <a href="https://bugzilla.redhat.com/show_bug.cgi?id=1225531">BZ#1225531</a>
   
