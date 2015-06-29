@@ -63,7 +63,7 @@ to use different fqdn or ip address. Use --help for more options.
   
   --cafile CAFILE 
   Specify the full path for the CA file, it will be created if doesn't exist.
-
+  
   --vdsm-port VDSM_PORT
   The port to be used in the communication between the node agent and Engine,
   if not provided will be used the default port 54321
