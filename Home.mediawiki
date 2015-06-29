@@ -77,8 +77,8 @@ to use different fqdn or ip address. Use --help for more options.
   Yes. 
 
 * How it works?
-  ovirt-register uses http protocol to register the host into ovirt-engine
-  and saves public key into /home/USER/.ssh/authorized_keys. If oVirt admin
+  ovirt-register uses http protocol to register the host into oVirt Engine
+  and saves the public key into authorized_keys. If oVirt admin
   approves the host, oVirt Engine will connect into the host and install
   all required packages with host-deploy.
 
