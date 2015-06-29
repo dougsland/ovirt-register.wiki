@@ -68,6 +68,20 @@ to use different fqdn or ip address. Use --help for more options.
   The port to be used in the communication between the node agent and Engine,
   if not provided will be used the default port 54321
 
+<b><u>FAQ</u></b>:
+
+* Does it support non root user register the host?
+  Yes. Keep in mind that '''oVirt Engine admin must approve''' the host.
+
+* What about vdsm-reg project which oVirt Node uses? Is it get deprecated?
+  Yes. 
+
+* How it works?
+  ovirt-register uses http protocol to register the host into ovirt-engine
+  and saves public key into /home/users/.ssh/authorized_keys. If oVirt admin
+  approves the host the host-deploy will connect into the host and install
+  required packages/projects.
+
 <b><u>Troubleshooting</u></b>:
 
 * After approval with a '''non root user''', I see:
@@ -82,3 +96,4 @@ to use different fqdn or ip address. Use --help for more options.
 * Fedora 22 host:
    Message: ssh_dispatch_run_fatal: no matching key exchange method found
    See: https://bugzilla.redhat.com/show_bug.cgi?id=1225531
+  
