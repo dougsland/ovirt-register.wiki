@@ -9,6 +9,11 @@ Welcome to the ovirt-register wiki!
   If you are running python2 (CentOS 6):
   $ sudo yum install python-ovirt-register
 
+  Which version of python Am I running?
+  See in the release notes of your favorite distro
+  or 
+  $ ls -la path/to/python
+
 <b><u>Building and Installing the rpm</u></b>:
 
   $ git clone this-repo
