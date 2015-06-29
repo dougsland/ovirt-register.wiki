@@ -1,6 +1,13 @@
 Welcome to the ovirt-register wiki!
 
-<b>ovirt-register</b> repo provides the python-ovirt-register rpm package that includes the tool ovirt-register and a python library (ovirtregister) to register supported Linux distro like: Fedora, ovirt-node, RHEL, CentOS as hypervisor of oVirt Engine. 
+<b>ovirt-register</b> repo provides the python-ovirt-register rpm package that includes the tool ovirt-register and a python library (ovirt_register) to register supported Linux distro like: Fedora, ovirt-node, RHEL, CentOS as hypervisor of oVirt Engine. 
+
+<b><u>Installing in Fedora 21 or higher/CentOS (EPEL)</u></b>:
+  If you running python3 use:
+  $ sudo dnf install python3-ovirt-register
+
+  If you are running python2 (CentOS 6):
+  $ sudo yum install python-ovirt-register
 
 <b><u>Building and Installing the rpm</u></b>:
 
@@ -47,3 +54,10 @@ to use different fqdn or ip address. Use --help for more options.
   --vdsm-port VDSM_PORT
   The port to be used in the communication between the node agent and Engine,
   if not provided will be used the default port 54321
+
+<b><u>Troubleshooting</u></b>:
+
+After approval with a non root user, I see:
+   Message: Unexpected error during execution: sudo: a password is required 
+   Answer: The non root user must have the permission to execute sudo commands without
+           asking the password.
