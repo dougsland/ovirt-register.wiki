@@ -69,7 +69,8 @@ to use different fqdn or ip address. Use --help for more options.
   if not provided will be used the default port 54321
   
   --force-uuid UUID
-  Force the UUID of machine. Its useful for machines that provides duplicate UUID.
+  Force the UUID of machine. Its useful for machines that provides duplicate
+  UUID.
 
 <b><u>FAQ</u></b>:
 
