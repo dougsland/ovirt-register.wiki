@@ -33,6 +33,8 @@ to use different fqdn or ip address. Use --help for more options.
   Engine FQDN (See also: --check-fqdn)
 
 <b><u>Optional options</u></b>:
+  --engine-https-port ENGINE_HTTPS_PORT
+  Define engine https port. If not provided, will be used 443
 
   --node-fqdn NODE_FQDN
   Node FQDN or IP address
@@ -56,6 +58,12 @@ to use different fqdn or ip address. Use --help for more options.
   Specify an existing fingerprint to be validated against
   Engine CA fingerprint
   
+  --log LOGFILE
+  Specify a file to redirect the log
+  
+  --cafile CAFILE 
+  Specify the full path for the CA file, it will be created if doesn't exist.
+
   --vdsm-port VDSM_PORT
   The port to be used in the communication between the node agent and Engine,
   if not provided will be used the default port 54321
