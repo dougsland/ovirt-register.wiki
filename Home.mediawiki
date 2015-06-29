@@ -73,5 +73,4 @@ After approval with a '''non root user''', I see:
 
 Fedora 22 host:
    Message: ssh_dispatch_run_fatal: no matching key exchange method found
-   See: https://bugzilla.redhat.com/show_bug.cgi?id=1225531
      
