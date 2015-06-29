@@ -83,7 +83,8 @@ to use different fqdn or ip address. Use --help for more options.
   all required packages with host-deploy.
 
 * Do you have example of python module usage?
-  See: Download this git repo and see the source python-ovirt-register-NVR/scripts/ovirt-register
+  See: Download this git repo and see the source
+  python-ovirt-register-NVR/scripts/ovirt-register
 
 <b><u>Troubleshooting</u></b>:
 
