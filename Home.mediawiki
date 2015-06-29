@@ -62,7 +62,7 @@ to use different fqdn or ip address. Use --help for more options.
 
 <b><u>Troubleshooting</u></b>:
 
-After approval with a non root user, I see:
+After approval with a '''non root user''', I see:
    Message: Unexpected error during execution: sudo: a password is required 
    Answer: The non root user must have the permission to execute sudo commands
            without asking the password.
@@ -70,3 +70,8 @@ After approval with a non root user, I see:
    Message: sudo: sorry, you must have a tty to run sudo
    Answer: Some distros still makes sudo require a TTY to execute commands. 
            To disable in sudoers file, see man sudoers (requiretty option)
+
+Fedora 22 host:
+   Message: ssh_dispatch_run_fatal: no matching key exchange method found
+   See: https://bugzilla.redhat.com/show_bug.cgi?id=1225531
+     
