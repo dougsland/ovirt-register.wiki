@@ -90,7 +90,7 @@ to use different fqdn or ip address. Use --help for more options.
   approves the host, oVirt Engine will connect into the host and install
   all required packages with host-deploy.
 
-* Do you have example of python module usage?
+* Do you have an example of python module usage?
   Download this git repo and see the source:
   python-ovirt-register-NVR/scripts/ovirt-register
 
