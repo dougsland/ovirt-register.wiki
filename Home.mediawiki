@@ -105,7 +105,7 @@ Example reading messages:
   tail -f /var/log/messags
 
 Example setting log:
-  ovirt-register --engine-fqdn engine.localdomain --log /tmp/ovirt-register.log
+  ovirt-register --engine-fqdn engine.local --log /tmp/ovirt-register.log
 
 <b><u>Troubleshooting</u></b>:
 
