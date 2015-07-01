@@ -50,10 +50,9 @@ to use different fqdn or ip address. Use --help for more options.
   SSH port to establish the connection with Engine If not provided,
   the script will use the default SSH port 22
   
-  --check-fqdn CHECK_FQDN
-  Disable or Enable FQDN check for Engine CA, this option is
-  enabled by default (Use: True or False)
-  
+  --nocheck-fqdn CHECK_FQDN
+  Disable check for Engine CA, this option is enabled by default
+
   --fingerprint FINGERPRINT
   Specify an existing fingerprint to be validated against
   Engine CA fingerprint
@@ -72,6 +71,8 @@ to use different fqdn or ip address. Use --help for more options.
   Force the UUID of machine. Its useful for machines that provides duplicate
   UUID.
 
+  --nopersist-uuid
+  Do not persist UUID in the disk (/etc/vdsm/vdsm.id)
 <b><u>FAQ</u></b>:
 
 * Does it support non root user register the host?
