@@ -9,7 +9,7 @@ Welcome to the ovirt-register wiki!
   If you running python2 use:
   $ sudo dnf install python-ovirt-register
 
-<b><u>CentOS EPEL6 or CentOS EPEL7</u></b>:
+<b><u>CentOS EPEL6 or EPEL7</u></b>:
   $ sudo yum install python-ovirt-register
 
   Which version of python my distro is running?
