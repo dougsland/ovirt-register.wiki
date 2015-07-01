@@ -104,7 +104,7 @@ Example of reading journal:
   journalctl -n50 -x --no-page
 
 Example of reading messages:
-  tail -f /var/log/messags
+  tail -f /var/log/messages
 
 Example setting a log file:
   ovirt-register --engine-fqdn engine.local --log /tmp/ovirt-register.log
