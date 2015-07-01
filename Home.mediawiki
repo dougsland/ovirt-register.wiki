@@ -5,11 +5,11 @@ Welcome to the ovirt-register wiki!
 <b><u>Installing in Fedora</u></b>:
   If you running python3 use:
   $ sudo dnf install python3-ovirt-register
-
+  
   If you running python2 use:
   $ sudo dnf install python-ovirt-register
 
-  CentOS 6 or CentOS 7:
+<b><u>CentOS EPEL6 or CentOS EPEL7</u></b>:
   $ sudo yum install python-ovirt-register
 
   Which version of python my distro is running?
