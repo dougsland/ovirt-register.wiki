@@ -94,6 +94,19 @@ to use different fqdn or ip address. Use --help for more options.
   Download this git repo and see the source:
   python-ovirt-register-NVR/scripts/ovirt-register
 
+<b><u>Logging</u></b>:
+The ovirt-register tool uses journal or syslog (/var/log/messages).
+If you would like to save  the output use --log my_log_file
+
+Example reading journal:
+  * journalctl -n50 -x --no-page
+
+Example reading messages:
+  * tail -f /var/log/messags
+
+Example setting log:
+  * ovirt-register --engine-fqdn engine.localdomain --log /tmp/ovirt-register.log
+
 <b><u>Troubleshooting</u></b>:
 
 * After approval with a '''non root user''', I see:
