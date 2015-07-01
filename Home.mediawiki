@@ -17,7 +17,7 @@ Welcome to the ovirt-register wiki!
   or 
   $ ls -la path/to/python
 
-<b><u>Building and Installing the rpm</u></b>:
+<b><u>Building and Installing manually the rpm</u></b>:
 
   $ git clone this-repo
   $ cp python-ovirt-register-NVR.tar.gz ~/rpmbuild/SOURCES
