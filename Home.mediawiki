@@ -97,7 +97,7 @@ to use different fqdn or ip address. Use --help for more options.
 <b><u>Logging</u></b>:
 
 The ovirt-register tool uses journal or syslog (/var/log/messages), it depends
-what the system is running.<br> If you would like to save the output use
+what the system is running. If you would like to save the output use
 --log my_log_file
 
 Example reading journal:
