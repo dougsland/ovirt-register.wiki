@@ -117,7 +117,7 @@ Example setting a log file:
 
    Message: sudo: sorry, you must have a tty to run sudo
    Answer: Some distros still makes sudo require a TTY to execute commands. 
-           More info: see sudoers man page . (requiretty option)
+           More info: see sudoers man page. (requiretty option)
 
 * Fedora 22:<br>
    Message: ssh_dispatch_run_fatal: no matching key exchange method found
