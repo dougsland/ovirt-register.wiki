@@ -12,7 +12,7 @@ Welcome to the ovirt-register wiki!
 <b><u>CentOS EPEL6 or EPEL7</u></b>:
   $ sudo yum install python-ovirt-register
 
-  Which version of python my distro is running?
+<b><u>Which version of python my distro is running?</u></b>
   See in the release notes of your favorite distro
   or 
   $ ls -la path/to/python
