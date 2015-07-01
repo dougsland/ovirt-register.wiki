@@ -70,7 +70,7 @@ to use different fqdn or ip address. Use --help for more options.
   --force-uuid UUID
   Force the UUID of machine. Its useful for machines that provides duplicate
   UUID.
-
+  
   --nopersist-uuid
   Do not persist UUID in the disk (/etc/vdsm/vdsm.id)
 <b><u>FAQ</u></b>:
