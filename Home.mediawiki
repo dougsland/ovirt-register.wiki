@@ -100,10 +100,10 @@ The ovirt-register tool uses journal or syslog (/var/log/messages), it depends
 what the system is running. If you would like to save the logging output in a
 file instead of keeping it into the system, use --log my_log_file
 
-Example reading journal:
+Example of reading journal:
   journalctl -n50 -x --no-page
 
-Example reading messages:
+Example of reading messages:
   tail -f /var/log/messags
 
 Example setting a log file:
