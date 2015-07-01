@@ -2,11 +2,11 @@ Welcome to the ovirt-register wiki!
 
 <b>ovirt-register</b> project provides the tool ovirt-register and the python module (ovirt_register) to register supported Linux distro like: Fedora, ovirt-node, RHEL, CentOS as hypervisor of oVirt Engine. Additionally, the spec file generates python-ovirt-register (python2) or python3-ovirt-register (python3) according with the distro generating the rpm.
 
-<b><u>Installing in Fedora or higher/CentOS (EPEL)</u></b>:
+<b><u>Installing in Fedora</u></b>:
   If you running python3 use:
   $ sudo dnf install python3-ovirt-register
 
-  If you are running python2 (CentOS 6):
+  If you are running python2 (CentOS 6 or CentOS 7):
   $ sudo yum install python-ovirt-register
 
   Which version of python my distro is running?
